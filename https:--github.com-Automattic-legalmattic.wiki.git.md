@@ -1,0 +1,1 @@
+https://github.com/Automattic/legalmattic.wiki.git
